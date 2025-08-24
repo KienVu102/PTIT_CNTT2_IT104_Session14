@@ -1,0 +1,9 @@
+.form-group {
+  display: flex;
+  flex-direction: column;
+  width: 200px;
+}
+
+.btn-primary {
+  background-color: rgb(52, 52, 246);
+}
